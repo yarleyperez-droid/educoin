@@ -2,6 +2,9 @@ generator client {
   provider        = "prisma-client"
   output          = "../src/generated/prisma"
   previewFeatures = ["partialIndexes"]
+  // NestJS compila a CommonJS: sin esto el cliente generado usa import.meta
+  // y Node lo carga como ESM ("exports is not defined in ES module scope").
+  moduleFormat = "cjs"
 }
 
 datasource db {

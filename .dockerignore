@@ -1,0 +1,15 @@
+.git
+.github
+node_modules
+frontend
+dist
+coverage
+.data
+test
+docs
+db
+*.md
+.env
+.env.*
+!.env.example
+src/generated
