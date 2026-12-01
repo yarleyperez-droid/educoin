@@ -17,6 +17,7 @@
 | [`docs/EduCoin.md`](docs/EduCoin.md) | **Ficha técnica oficial** (Plan de Dirección Técnica v1.0): requerimientos por rol (Dev 1/2/3), stack permitido, estándares de código y flujo Git. |
 | [`docs/post_mvp.md`](docs/post_mvp.md) | **Post-MVP (backlog + planes, documento único)**: trazabilidad contra la ficha (§0), funcionalidades planificadas que *no existen aún* en la BD (Parte I) + plan de la épica E7 — canje con aprobación (Parte II) + plan de la épica E8 — minijuegos como pregunta de actividad (Parte III) + plan de la épica E9 — KaTeX + responsive (Parte IV). |
 | [`docs/guard_pertenencia.md`](docs/guard_pertenencia.md) | **Guard `@PerteneceA`**: cómo funciona la verificación de propiedad de recursos y cómo declararla en endpoints nuevos. |
+| [`docs/docker.md`](docs/docker.md) | **Guía de Docker Compose**: arranque de API + web + PostgreSQL, variables, volúmenes, healthchecks y solución de problemas. |
 | [`.opencode/agents/AGENTS.md`](.opencode/agents/AGENTS.md) | Guardrails del proyecto para agentes de IA. |
 | [`package.json`](package.json) | **Backend NestJS** (API REST): scripts, dependencias y `engines`. |
 | [`src/`](src) | Código del backend (NestJS). Módulos reales: `auth` (H2.1 completo), `autorizacion`, `classes` (parcial), `common/` (guards, decorators, filters), `config/` (validación .env), `prisma/`, `generated/prisma/`. |
